@@ -1,6 +1,6 @@
 # Differential DNA Methylation Analysis in Post-mortem Hippocampus of Patients with Bipolar Disorder and Controls
 
-**Undergraduate Course 2019 Fall, Personal project at RISE (Research Intensive Self-motivated Education)**
+**Undergraduate Course 2020 Fall, Personal project at RISE (Research Intensive Self-motivated Education)**
 
 > *Conducted as an Undergraduate Research Assistant at **BCGLab**, **Division of Life Sciences**, Incheon National University.*
 
